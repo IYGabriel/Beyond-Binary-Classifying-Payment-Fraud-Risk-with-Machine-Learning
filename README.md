@@ -1,4 +1,4 @@
-# 🔍 Beyond Binary: Payment Fraud Risk Classification with Machine Learning
+# Beyond Binary: Payment Fraud Risk Classification with Machine Learning
 
 <div align="center">
 
@@ -21,7 +21,7 @@ Most payment fraud detection systems are **reactive and binary** — they flag i
 
 > *"The question is not just which individual transaction is fraudulent — it is where, when, and how fraud risk concentrates systematically across payment channels."*
 
-### 🎯 What This Project Does
+### What This Project Does
 
 - **Multi-class risk classification** (Low / Medium / High) of aggregated payment fraud data using Logistic Regression and Random Forest
 - **Unsupervised fraud typology discovery** via KMeans clustering + PCA visualisation
@@ -30,7 +30,7 @@ Most payment fraud detection systems are **reactive and binary** — they flag i
 
 ---
 
-## 📊 Results at a Glance
+## Results at a Glance
 
 | Model | Weighted F1 | Weighted Recall | High-Risk Precision | High-Risk Recall |
 |-------|-------------|-----------------|---------------------|------------------|
@@ -39,17 +39,17 @@ Most payment fraud detection systems are **reactive and binary** — they flag i
 
 > **Random Forest achieves perfect precision and recall on the High-risk class** — zero missed high-risk windows, zero false alarms for the most critical fraud tier.
 
-### 🔎 Three Fraud Typologies Discovered
+### Three Fraud Typologies Discovered
 
 | Cluster | Profile | Characteristics | Mitigation Strategy |
 |---------|---------|-----------------|---------------------|
-| 🎯 Type 1 | High-Value Targeted | Low volume, very high per-tx value | Enhanced KYC, out-of-band verification |
-| 📦 Type 2 | High-Volume Scaled | Very high volume, low per-tx value | Velocity controls, rate limiting |
-| 🔀 Type 3 | Mixed-Profile Hybrid | Moderate value + volume | Behavioural analytics |
+| Type 1 | High-Value Targeted | Low volume, very high per-tx value | Enhanced KYC, out-of-band verification |
+| Type 2 | High-Volume Scaled | Very high volume, low per-tx value | Velocity controls, rate limiting |
+| Type 3 | Mixed-Profile Hybrid | Moderate value + volume | Behavioural analytics |
 
 ---
 
-## 🗂️ Repository Structure
+## Repository Structure
 
 ```
 payment-fraud-ml/
@@ -94,7 +94,7 @@ payment-fraud-ml/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Python 3.10+
@@ -133,7 +133,7 @@ jupyter notebook notebooks/04_clustering.ipynb
 
 ---
 
-## 📐 Methodology
+## Methodology
 
 ### Machine Learning Task
 
@@ -228,7 +228,7 @@ All data is sourced from **Ireland's Open Government Data Portal** ([data.gov.ie
 
 ---
 
-## 💡 Key Findings
+## Key Findings
 
 ### 1. Fraud is structurally concentrated, not random
 Card payments account for **>60% of aggregate fraud value** despite being one of many payment channels. This structural concentration means risk cannot be treated as uniformly distributed.
@@ -244,7 +244,7 @@ Fraud intensity exhibits identifiable Q3 spikes and secular growth trends. A cla
 
 ---
 
-## 📦 Requirements
+## Requirements
 
 ```
 pandas>=2.0
@@ -261,7 +261,7 @@ See `requirements.txt` for full pinned versions.
 
 ---
 
-## 🔮 Future Extensions
+## Future Extensions
 
 - [ ] Multi-country EU dataset integration for cross-jurisdictional validation
 - [ ] Real-time streaming pipeline (Apache Kafka / Flink)
@@ -273,12 +273,6 @@ See `requirements.txt` for full pinned versions.
 
 ## 📄 Publication
 
-This work was submitted as the assessed project for:
-
-- **Module:** Programming for Financial Data Science (H9PFDS)
-- **Programme:** MSc Financial Technology (Year 1)
-- **Institution:** National College of Ireland, Dublin
-- **Student:** Iyanuoluwa Gabriel Olaniran (ID: 24278165)
 
 The accompanying LaTeX paper (`paper/fraud_detection_paper.tex`) is formatted for academic publication and includes full mathematical derivations, equations, and references.
 
@@ -286,10 +280,9 @@ The accompanying LaTeX paper (`paper/fraud_detection_paper.tex`) is formatted fo
 
 ## 📬 Contact
 
-**Iyanuoluwa Gabriel Olaniran**  
-MSc FinTech — National College of Ireland  
-📧 24278165@ncirl.ie  
-🔗 [LinkedIn](https://linkedin.com) | 🐦 [Twitter](https://twitter.com)
+**Iyanuoluwa Gabriel Olaniran**   
+📧 olaniran.iyanuoluwa@gmail.com
+🔗 [LinkedIn](https://www.linkedin.com/in/iyanuoluwa-olaniran/) | X [Twitter](https://x.com/iyanugabriel__)
 
 ---
 
